@@ -1,0 +1,74 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "ok-sign",
+  "modified": "2026-02-06 15:32:12.874332",
+  "name": "Approved",
+  "style": "Success",
+  "workflow_state_name": "Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "remove",
+  "modified": "2026-02-06 15:32:12.877338",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-02-12 00:07:25.463804",
+  "name": "Draft",
+  "style": "",
+  "workflow_state_name": "Draft"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-21 14:40:12.405939",
+  "name": "Pending Supervisor",
+  "style": "Warning",
+  "workflow_state_name": "Pending Supervisor"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-21 14:40:36.724607",
+  "name": "Pending Operations Manager",
+  "style": "Warning",
+  "workflow_state_name": "Pending Operations Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-21 14:40:50.116528",
+  "name": "Pending Department Manager",
+  "style": "Warning",
+  "workflow_state_name": "Pending Department Manager"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-21 14:41:03.825964",
+  "name": "Pending GM",
+  "style": "Warning",
+  "workflow_state_name": "Pending GM"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-06-21 14:41:18.018457",
+  "name": "Pending HR",
+  "style": "Warning",
+  "workflow_state_name": "Pending HR"
+ }
+]

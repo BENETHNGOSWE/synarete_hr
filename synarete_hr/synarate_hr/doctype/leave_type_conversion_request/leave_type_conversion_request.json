@@ -1,0 +1,418 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-06-23 12:45:45.708342",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "employee",
+  "employee_name",
+  "col_break_emp",
+  "branch",
+  "employee_category",
+  "supervisor",
+  "sec_break_original",
+  "leave_application",
+  "current_leave_type",
+  "from_date",
+  "col_break_orig",
+  "to_date",
+  "total_days",
+  "sec_break_current_bal",
+  "current_allocated",
+  "current_used",
+  "col_break_curr_bal",
+  "current_remaining",
+  "current_after_conversion",
+  "sec_break_conversion",
+  "new_leave_type",
+  "col_break_new",
+  "reason",
+  "sec_break_new_bal",
+  "new_allocated",
+  "new_used",
+  "col_break_new_bal",
+  "new_remaining",
+  "new_after_conversion",
+  "sec_break_approval",
+  "supervisor_remarks",
+  "ops_manager_remarks",
+  "dept_manager_remarks",
+  "col_break_approval",
+  "gm_remarks",
+  "hr_remarks",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "LTC-.YYYY.-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "LTC-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_emp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee.branch",
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Branch",
+   "options": "Branch",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.custom_employee_category",
+   "fieldname": "employee_category",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Employee Category",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.reports_to",
+   "fieldname": "supervisor",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Supervisor",
+   "options": "Employee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_break_original",
+   "fieldtype": "Section Break",
+   "label": "Original Leave Application"
+  },
+  {
+   "fieldname": "leave_application",
+   "fieldtype": "Link",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Leave Application",
+   "options": "Leave Application",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "leave_application.leave_type",
+   "fieldname": "current_leave_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Current Leave Type",
+   "options": "Leave Type",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leave_application.from_date",
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_orig",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "leave_application.to_date",
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leave_application.total_leave_days",
+   "fieldname": "total_days",
+   "fieldtype": "Float",
+   "label": "Total Days",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_break_current_bal",
+   "fieldtype": "Section Break",
+   "label": "Current Leave Type Balance"
+  },
+  {
+   "description": "Total allocated for current leave type",
+   "fieldname": "current_allocated",
+   "fieldtype": "Float",
+   "label": "Allocated",
+   "read_only": 1
+  },
+  {
+   "description": "Total used including this leave",
+   "fieldname": "current_used",
+   "fieldtype": "Float",
+   "label": "Used",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_curr_bal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Balance remaining",
+   "fieldname": "current_remaining",
+   "fieldtype": "Float",
+   "label": "Remaining",
+   "read_only": 1
+  },
+  {
+   "description": "Balance after converting (will increase by total_days)",
+   "fieldname": "current_after_conversion",
+   "fieldtype": "Float",
+   "label": "After Conversion",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_break_conversion",
+   "fieldtype": "Section Break",
+   "label": "Convert To"
+  },
+  {
+   "fieldname": "new_leave_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "New Leave Type",
+   "options": "Leave Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_break_new",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "label": "Reason for Conversion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_break_new_bal",
+   "fieldtype": "Section Break",
+   "label": "New Leave Type Balance"
+  },
+  {
+   "description": "Total allocated for new leave type",
+   "fieldname": "new_allocated",
+   "fieldtype": "Float",
+   "label": "Allocated",
+   "read_only": 1
+  },
+  {
+   "description": "Used before conversion",
+   "fieldname": "new_used",
+   "fieldtype": "Float",
+   "label": "Currently Used",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_break_new_bal",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Balance before conversion",
+   "fieldname": "new_remaining",
+   "fieldtype": "Float",
+   "label": "Currently Remaining",
+   "read_only": 1
+  },
+  {
+   "description": "Balance after converting (will decrease by total_days)",
+   "fieldname": "new_after_conversion",
+   "fieldtype": "Float",
+   "label": "After Conversion",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sec_break_approval",
+   "fieldtype": "Section Break",
+   "label": "Approval Remarks"
+  },
+  {
+   "depends_on": "eval:doc.employee_category=='Field Staff'",
+   "fieldname": "supervisor_remarks",
+   "fieldtype": "Small Text",
+   "label": "Supervisor Remarks"
+  },
+  {
+   "depends_on": "eval:doc.employee_category=='Field Staff'",
+   "fieldname": "ops_manager_remarks",
+   "fieldtype": "Small Text",
+   "label": "Operations Manager Remarks"
+  },
+  {
+   "depends_on": "eval:doc.employee_category=='Back Office'",
+   "fieldname": "dept_manager_remarks",
+   "fieldtype": "Small Text",
+   "label": "Department Manager Remarks"
+  },
+  {
+   "fieldname": "col_break_approval",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gm_remarks",
+   "fieldtype": "Small Text",
+   "label": "General Manager Remarks"
+  },
+  {
+   "fieldname": "hr_remarks",
+   "fieldtype": "Small Text",
+   "label": "HR Remarks"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Leave Type Conversion Request",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Leave Type Conversion Request",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-23 13:38:45.154563",
+ "modified_by": "Administrator",
+ "module": "Synarate HR",
+ "name": "Leave Type Conversion Request",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "if_owner": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Supervisor",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Operations Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Department Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "General Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

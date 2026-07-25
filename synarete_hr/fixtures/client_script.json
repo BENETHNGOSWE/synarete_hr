@@ -1,0 +1,13 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Employee",
+  "enabled": 1,
+  "modified": "2026-07-21 23:58:29.895878",
+  "module": null,
+  "name": "Hide Allocated Leaves - CSS",
+  "script": "\nfrappe.ui.form.on('Employee', {\n    refresh(frm) {\n        const privileged = [\n            \"System Manager\", \"HR Manager\", \"HR User\",\n            \"Supervisor\", \"Operations Manager\", \"Department Manager\",\n            \"General Manager\", \"Leave Approver\"\n        ];\n        const is_privileged = (frappe.user_roles || []).some(r => privileged.includes(r));\n        if (is_privileged) return;\n\n        const hide_it = () => {\n            // Target the exact structure: div.form-dashboard-section.custom containing a table\n            $(\"div.form-dashboard-section.custom\").each(function() {\n                if ($(this).find(\"table\").length > 0) {\n                    $(this).hide();\n                    console.log(\"Synarete: Hidden Allocated Leaves section\");\n                }\n            });\n        };\n\n        // Run multiple times as dashboard loads async\n        [100, 300, 700, 1500, 3000].forEach(t => setTimeout(hide_it, t));\n        \n        // Watch for late-loading content\n        const observer = new MutationObserver(() => hide_it());\n        observer.observe(document.body, {childList: true, subtree: true});\n        setTimeout(() => observer.disconnect(), 10000);\n    }\n});\n",
+  "view": "Form"
+ }
+]

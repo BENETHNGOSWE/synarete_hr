@@ -1,0 +1,179 @@
+{
+ "charts": [
+  {
+   "chart_name": "Monthly Leave Trend",
+   "label": "Monthly Leave Trend"
+  },
+  {
+   "chart_name": "Leave Applications by Branch",
+   "label": "Leave by Branch"
+  },
+  {
+   "chart_name": "Leave Type Distribution",
+   "label": "Leave Types"
+  },
+  {
+   "chart_name": "Leave by Department",
+   "label": "Leave by Department"
+  },
+  {
+   "chart_name": "Leave by Employee Category",
+   "label": "Leave by Category"
+  },
+  {
+   "chart_name": "Leave Status Overview",
+   "label": "Status Overview"
+  }
+ ],
+ "content": "[{\"type\": \"header\", \"data\": {\"text\": \"<h2>\\ud83d\\udcca Synarete Leaves Dashboard</h2>\", \"col\": 12}}, {\"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"type\": \"header\", \"data\": {\"text\": \"<h4>\\ud83c\\udfaf Real-Time Overview</h4>\", \"col\": 12}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\ud83c\\udfd6\\ufe0f On Leave Now\", \"col\": 3}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\ud83d\\udcc5 Upcoming (7 Days)\", \"col\": 3}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\u23f3 Pending Approvals\", \"col\": 3}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\ud83d\\udcb0 Cash Support (YTD)\", \"col\": 3}}, {\"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"type\": \"header\", \"data\": {\"text\": \"<h4>\\ud83d\\udcc5 Monthly Statistics (MTD)</h4>\", \"col\": 12}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\u2705 Approved (MTD)\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\u274c Rejected (MTD)\", \"col\": 4}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\ud83d\\udcca Total Leave Taken (MTD)\", \"col\": 4}}, {\"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"type\": \"header\", \"data\": {\"text\": \"<h4>\\ud83d\\udcc6 Yearly Statistics (YTD)</h4>\", \"col\": 12}}, {\"type\": \"number_card\", \"data\": {\"number_card_name\": \"\\ud83d\\udcc8 Total Leave Taken (YTD)\", \"col\": 12}}, {\"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"type\": \"header\", \"data\": {\"text\": \"<h4>\\ud83d\\udcc8 Trends & Analytics</h4>\", \"col\": 12}}, {\"type\": \"chart\", \"data\": {\"chart_name\": \"Monthly Leave Trend\", \"col\": 12}}, {\"type\": \"chart\", \"data\": {\"chart_name\": \"Leave Applications by Branch\", \"col\": 6}}, {\"type\": \"chart\", \"data\": {\"chart_name\": \"Leave Type Distribution\", \"col\": 6}}, {\"type\": \"chart\", \"data\": {\"chart_name\": \"Leave by Department\", \"col\": 6}}, {\"type\": \"chart\", \"data\": {\"chart_name\": \"Leave by Employee Category\", \"col\": 6}}, {\"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"type\": \"header\", \"data\": {\"text\": \"<h4>\\ud83d\\udd17 Quick Access</h4>\", \"col\": 12}}]",
+ "creation": "2026-07-09 13:14:08.842190",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "leaderboard",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Leaves Dashboard",
+ "links": [
+  {
+   "hidden": 0,
+   "icon": "leave",
+   "is_query_report": 0,
+   "label": "Leave Operations",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Leave Application",
+   "link_count": 0,
+   "link_to": "Leave Application",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Leave Extension Request",
+   "link_count": 0,
+   "link_to": "Leave Extension Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Leave Type Conversion Request",
+   "link_count": 0,
+   "link_to": "Leave Type Conversion Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Leave Allocation",
+   "link_count": 0,
+   "link_to": "Leave Allocation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "icon": "report",
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 0,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Leave Management Report",
+   "link_count": 0,
+   "link_to": "Synarete Leave Management Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employee Leave Balance",
+   "link_count": 0,
+   "link_to": "Employee Leave Balance",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Employee",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-07-09 13:14:08.842190",
+ "modified_by": "Administrator",
+ "module": "Synarate HR",
+ "name": "Leaves Dashboard",
+ "number_cards": [
+  {
+   "label": "\ud83c\udfd6\ufe0f On Leave Now",
+   "number_card_name": "\ud83c\udfd6\ufe0f On Leave Now"
+  },
+  {
+   "label": "\ud83d\udcc5 Upcoming (7 Days)",
+   "number_card_name": "\ud83d\udcc5 Upcoming (7 Days)"
+  },
+  {
+   "label": "\u23f3 Pending Approvals",
+   "number_card_name": "\u23f3 Pending Approvals"
+  },
+  {
+   "label": "\ud83d\udcb0 Cash Support (YTD)",
+   "number_card_name": "\ud83d\udcb0 Cash Support (YTD)"
+  },
+  {
+   "label": "\u2705 Approved (MTD)",
+   "number_card_name": "\u2705 Approved (MTD)"
+  },
+  {
+   "label": "\u274c Rejected (MTD)",
+   "number_card_name": "\u274c Rejected (MTD)"
+  },
+  {
+   "label": "\ud83d\udcca Total Leave Taken (MTD)",
+   "number_card_name": "\ud83d\udcca Total Leave Taken (MTD)"
+  },
+  {
+   "label": "\ud83d\udcc8 Total Leave Taken (YTD)",
+   "number_card_name": "\ud83d\udcc8 Total Leave Taken (YTD)"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "HR Manager"
+  },
+  {
+   "role": "HR User"
+  },
+  {
+   "role": "General Manager"
+  }
+ ],
+ "sequence_id": 100.0,
+ "shortcuts": [],
+ "title": "Leaves Dashboard"
+}

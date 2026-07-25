@@ -247,3 +247,177 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+# Fixtures - Auto-exported to JSON and imported on `bench migrate` in production
+# This is how UI-created configurations travel to production
+# Fixtures - All customizations that travel to production
+fixtures = [
+    # ===== CUSTOM FIELDS (only ours - prefixed with custom_ that WE added) =====
+    {
+        "dt": "Custom Field",
+        "filters": [
+            ["dt", "in", ["Employee", "Leave Application", "Leave Allocation"]],
+            ["fieldname", "in", [
+                # Employee custom fields
+                "custom_employee_category",
+                # Leave Application custom fields
+                "custom_employee_info_section",
+                "custom_designation",
+                "custom_branch",
+                "custom_col_break_emp_info",
+                "custom_employee_category",
+                "custom_supervisor",
+                "custom_department",
+                "custom_handover_section",
+                "custom_handover_employee",
+                "custom_handover_employee_name",
+                "custom_col_break_handover",
+                "custom_handover_designation",
+                "custom_handover_notes",
+                "custom_approval_section",
+                "custom_supervisor_remarks",
+                "custom_dept_manager_remarks",
+                "custom_ops_manager_remarks",
+                "custom_col_break_remarks",
+                "custom_gm_remarks",
+                "custom_hr_remarks",
+                "custom_proof_attachment",
+                "custom_cash_support_section",
+                "custom_cash_support_amount",
+                "custom_cash_support_reason",
+                "custom_col_break_cash",
+                "custom_expense_account",
+                "custom_payment_account",
+                "custom_journal_entry"
+            ]]
+        ]
+    },
+    # ===== CUSTOM ROLES =====
+    {
+        "dt": "Role",
+        "filters": [
+            ["name", "in", [
+                "Supervisor",
+                "Operations Manager",
+                "General Manager",
+                "Department Manager"
+            ]]
+        ]
+    },
+    # ===== LEAVE TYPES (ours only) =====
+    {
+        "dt": "Leave Type",
+        "filters": [
+            ["name", "in", [
+                "Bereavement Leave",
+                "Compassionate Leave"
+            ]]
+        ]
+    },
+    # ===== WORKFLOWS =====
+    {
+        "dt": "Workflow",
+        "filters": [
+            ["name", "in", [
+                "Field Staff Leave Workflow",
+                "Back Office Leave Workflow",
+                "Field Staff Leave Extension Workflow",
+                "Back Office Leave Extension Workflow",
+                "Field Staff Leave Conversion Workflow",
+                "Back Office Leave Conversion Workflow"
+            ]]
+        ]
+    },
+    # ===== WORKFLOW STATES =====
+    {
+        "dt": "Workflow State",
+        "filters": [
+            ["name", "in", [
+                "Draft",
+                "Pending Supervisor",
+                "Pending Operations Manager",
+                "Pending Department Manager",
+                "Pending GM",
+                "Pending HR",
+                "Approved",
+                "Rejected"
+            ]]
+        ]
+    },
+    # ===== WORKFLOW ACTIONS =====
+    {
+        "dt": "Workflow Action Master",
+        "filters": [
+            ["name", "in", ["Submit", "Approve", "Reject", "Forward"]]
+        ]
+    },
+    # ===== SERVER SCRIPTS (all from our module) =====
+    {
+        "dt": "Server Script",
+        "filters": [
+            ["module", "=", "Synarate HR"]
+        ]
+    },
+    # ===== CLIENT SCRIPTS =====
+    {
+        "dt": "Client Script",
+        "filters": [
+            ["name", "in", ["Hide Allocated Leaves - CSS"]]
+        ]
+    },
+    # ===== CUSTOM DOCPERMS =====
+    {
+        "dt": "Custom DocPerm",
+        "filters": [
+            ["parent", "in", [
+                "Leave Application",
+                "Leave Allocation",
+                "Leave Extension Request",
+                "Leave Type Conversion Request"
+            ]]
+        ]
+    },
+    # ===== NUMBER CARDS (all our KPI cards) =====
+    {
+        "dt": "Number Card",
+        "filters": [
+            ["label", "in", [
+                "🏖️ On Leave Now",
+                "📅 Upcoming (7 Days)",
+                "⏳ Pending Approvals",
+                "✅ Approved (MTD)",
+                "❌ Rejected (MTD)",
+                "📊 Total Leave Taken (MTD)",
+                "📈 Total Leave Taken (YTD)",
+                "💰 Cash Support (YTD)"
+            ]]
+        ]
+    },
+    # ===== DASHBOARD CHARTS =====
+    {
+        "dt": "Dashboard Chart",
+        "filters": [
+            ["name", "in", [
+                "Monthly Leave Trend",
+                "Leave Applications by Branch",
+                "Leave Type Distribution",
+                "Leave by Department",
+                "Leave Status Overview",
+                "Leave by Employee Category"
+            ]]
+        ]
+    },
+    # ===== WORKSPACES =====
+    {
+        "dt": "Workspace",
+        "filters": [
+            ["name", "in", ["Leaves Dashboard"]]
+        ]
+    },
+    # ===== REPORTS =====
+    {
+        "dt": "Report",
+        "filters": [
+            ["name", "in", ["Synarete Leave Management Report"]]
+        ]
+    }
+]

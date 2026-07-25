@@ -1,0 +1,54 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-06-21 14:37:30.052233",
+  "name": "Supervisor",
+  "restrict_to_domain": null,
+  "role_name": "Supervisor",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-06-21 14:37:31.545532",
+  "name": "Operations Manager",
+  "restrict_to_domain": null,
+  "role_name": "Operations Manager",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-06-21 14:37:31.557011",
+  "name": "General Manager",
+  "restrict_to_domain": null,
+  "role_name": "General Manager",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 0,
+  "modified": "2026-06-21 14:37:31.561826",
+  "name": "Department Manager",
+  "restrict_to_domain": null,
+  "role_name": "Department Manager",
+  "two_factor_auth": 0
+ }
+]
