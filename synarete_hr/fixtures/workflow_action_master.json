@@ -19,5 +19,12 @@
   "modified": "2026-02-06 15:32:12.906917",
   "name": "Approve",
   "workflow_action_name": "Approve"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-07-31 00:28:18.200900",
+  "name": "Forward to Ops Manager",
+  "workflow_action_name": "Forward to Ops Manager"
  }
 ]

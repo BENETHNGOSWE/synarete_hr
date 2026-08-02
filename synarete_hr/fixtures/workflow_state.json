@@ -70,5 +70,23 @@
   "name": "Pending HR",
   "style": "Warning",
   "workflow_state_name": "Pending HR"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-07-31 00:28:17.857703",
+  "name": "Pending Ops Leads",
+  "style": "Warning",
+  "workflow_state_name": "Pending Ops Leads"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-07-31 00:28:18.185772",
+  "name": "Pending Ops Manager",
+  "style": "Warning",
+  "workflow_state_name": "Pending Ops Manager"
  }
 ]

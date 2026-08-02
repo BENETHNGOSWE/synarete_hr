@@ -251,46 +251,38 @@ app_license = "mit"
 # This is how UI-created configurations travel to production
 # Fixtures - All customizations that travel to production
 fixtures = [
-    # ===== CUSTOM FIELDS (only ours - prefixed with custom_ that WE added) =====
+    # ===== CUSTOM FIELDS =====
+    # AUTO-DETECT: Any field starting with "custom_" on our target DocTypes
+    # New fields automatically included in future exports
     {
         "dt": "Custom Field",
         "filters": [
-            ["dt", "in", ["Employee", "Leave Application", "Leave Allocation"]],
-            ["fieldname", "in", [
-                # Employee custom fields
-                "custom_employee_category",
-                # Leave Application custom fields
-                "custom_employee_info_section",
-                "custom_designation",
-                "custom_branch",
-                "custom_col_break_emp_info",
-                "custom_employee_category",
-                "custom_supervisor",
-                "custom_department",
-                "custom_handover_section",
-                "custom_handover_employee",
-                "custom_handover_employee_name",
-                "custom_col_break_handover",
-                "custom_handover_designation",
-                "custom_handover_notes",
-                "custom_approval_section",
-                "custom_supervisor_remarks",
-                "custom_dept_manager_remarks",
-                "custom_ops_manager_remarks",
-                "custom_col_break_remarks",
-                "custom_gm_remarks",
-                "custom_hr_remarks",
-                "custom_proof_attachment",
-                "custom_cash_support_section",
-                "custom_cash_support_amount",
-                "custom_cash_support_reason",
-                "custom_col_break_cash",
-                "custom_expense_account",
-                "custom_payment_account",
-                "custom_journal_entry"
+            ["dt", "in", [
+                "Employee",
+                "Leave Application",
+                "Leave Allocation",
+                "Leave Extension Request",
+                "Leave Type Conversion Request"
+            ]],
+            ["fieldname", "like", "custom_%"]
+        ]
+    },
+    
+    # ===== PROPERTY SETTERS =====
+    # For section renames, hidden fields, etc.
+    {
+        "dt": "Property Setter",
+        "filters": [
+            ["doc_type", "in", [
+                "Employee",
+                "Leave Application",
+                "Leave Allocation",
+                "Leave Extension Request",
+                "Leave Type Conversion Request"
             ]]
         ]
     },
+    
     # ===== CUSTOM ROLES =====
     {
         "dt": "Role",
@@ -299,11 +291,15 @@ fixtures = [
                 "Supervisor",
                 "Operations Manager",
                 "General Manager",
-                "Department Manager"
+                "Department Manager",
+                "Ops Leads",
+                "Ops Manager",
+                "MD"
             ]]
         ]
     },
-    # ===== LEAVE TYPES (ours only) =====
+    
+    # ===== LEAVE TYPES (only our new ones) =====
     {
         "dt": "Leave Type",
         "filters": [
@@ -313,21 +309,22 @@ fixtures = [
             ]]
         ]
     },
+    
     # ===== WORKFLOWS =====
+    # AUTO-DETECT: All workflows for our DocTypes
     {
         "dt": "Workflow",
         "filters": [
-            ["name", "in", [
-                "Field Staff Leave Workflow",
-                "Back Office Leave Workflow",
-                "Field Staff Leave Extension Workflow",
-                "Back Office Leave Extension Workflow",
-                "Field Staff Leave Conversion Workflow",
-                "Back Office Leave Conversion Workflow"
+            ["document_type", "in", [
+                "Leave Application",
+                "Leave Extension Request",
+                "Leave Type Conversion Request"
             ]]
         ]
     },
+    
     # ===== WORKFLOW STATES =====
+    # Include all states our workflows use
     {
         "dt": "Workflow State",
         "filters": [
@@ -336,6 +333,8 @@ fixtures = [
                 "Pending Supervisor",
                 "Pending Operations Manager",
                 "Pending Department Manager",
+                "Pending Ops Leads",
+                "Pending Ops Manager",
                 "Pending GM",
                 "Pending HR",
                 "Approved",
@@ -343,27 +342,47 @@ fixtures = [
             ]]
         ]
     },
+    
     # ===== WORKFLOW ACTIONS =====
     {
         "dt": "Workflow Action Master",
         "filters": [
-            ["name", "in", ["Submit", "Approve", "Reject", "Forward"]]
+            ["name", "in", [
+                "Submit",
+                "Approve",
+                "Reject",
+                "Forward",
+                "Forward to Ops Manager",
+                "Approve (Skip GM)",
+                "Escalate to GM/MD"
+            ]]
         ]
     },
-    # ===== SERVER SCRIPTS (all from our module) =====
+    
+    # ===== SERVER SCRIPTS =====
+    # AUTO-DETECT: All scripts from our module
     {
         "dt": "Server Script",
         "filters": [
             ["module", "=", "Synarate HR"]
         ]
     },
+    
     # ===== CLIENT SCRIPTS =====
+    # AUTO-DETECT: All client scripts on our target DocTypes
     {
         "dt": "Client Script",
         "filters": [
-            ["name", "in", ["Hide Allocated Leaves - CSS"]]
+            ["dt", "in", [
+                "Employee",
+                "Leave Application",
+                "Leave Extension Request",
+                "Leave Type Conversion Request",
+                "Leave Handover Suggestion"
+            ]]
         ]
     },
+    
     # ===== CUSTOM DOCPERMS =====
     {
         "dt": "Custom DocPerm",
@@ -376,48 +395,40 @@ fixtures = [
             ]]
         ]
     },
-    # ===== NUMBER CARDS (all our KPI cards) =====
+    
+    # ===== NUMBER CARDS =====
+    # AUTO-DETECT: All cards on our DocTypes
     {
         "dt": "Number Card",
         "filters": [
-            ["label", "in", [
-                "🏖️ On Leave Now",
-                "📅 Upcoming (7 Days)",
-                "⏳ Pending Approvals",
-                "✅ Approved (MTD)",
-                "❌ Rejected (MTD)",
-                "📊 Total Leave Taken (MTD)",
-                "📈 Total Leave Taken (YTD)",
-                "💰 Cash Support (YTD)"
-            ]]
+            ["document_type", "in", ["Leave Application", "Employee"]]
         ]
     },
+    
     # ===== DASHBOARD CHARTS =====
+    # AUTO-DETECT: All charts from our module
     {
         "dt": "Dashboard Chart",
         "filters": [
-            ["name", "in", [
-                "Monthly Leave Trend",
-                "Leave Applications by Branch",
-                "Leave Type Distribution",
-                "Leave by Department",
-                "Leave Status Overview",
-                "Leave by Employee Category"
-            ]]
+            ["module", "=", "Synarate HR"]
         ]
     },
+    
     # ===== WORKSPACES =====
+    # AUTO-DETECT: All workspaces from our module
     {
         "dt": "Workspace",
         "filters": [
-            ["name", "in", ["Leaves Dashboard"]]
+            ["module", "=", "Synarate HR"]
         ]
     },
+    
     # ===== REPORTS =====
+    # AUTO-DETECT: All reports from our module
     {
         "dt": "Report",
         "filters": [
-            ["name", "in", ["Synarete Leave Management Report"]]
+            ["module", "=", "Synarate HR"]
         ]
     }
 ]
