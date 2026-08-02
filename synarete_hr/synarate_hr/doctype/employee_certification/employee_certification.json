@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-27 15:40:15.102562",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "certification_type",
+  "certification_name",
+  "issuing_organization",
+  "certificate_number",
+  "issue_date",
+  "expiry_date",
+  "attachment",
+  "notes"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "certification_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Certification Type",
+   "options": "\nElectrical Certificate\nEWURA Certificate\nValid Driving License\nFirst Aid Certificate\nFire Certificate\nDefensive Driving\nWorking At Height\nChemical & Hazard Handling\nBees & Snakes Control\nProfessional Certification\nOther",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "description": "Specify if 'Other' or add details",
+   "fieldname": "certification_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Certificate Name / Details"
+  },
+  {
+   "columns": 2,
+   "fieldname": "issuing_organization",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Issuing Organization"
+  },
+  {
+   "columns": 1,
+   "fieldname": "certificate_number",
+   "fieldtype": "Data",
+   "label": "Certificate Number"
+  },
+  {
+   "columns": 1,
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Issue Date"
+  },
+  {
+   "columns": 1,
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Certificate Attachment"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-07-27 15:40:15.102562",
+ "modified_by": "Administrator",
+ "module": "Synarate HR",
+ "name": "Employee Certification",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-07-30 22:47:26.697604",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "suggested_employee",
+  "suggested_employee_name",
+  "reason",
+  "suggested_by",
+  "suggested_on",
+  "is_final"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "suggested_employee",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "in_list_view": 1,
+   "label": "Suggested Handover",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fetch_from": "suggested_employee.employee_name",
+   "fieldname": "suggested_employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "reason",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Reason / Notes",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "suggested_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Suggested By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "suggested_on",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Date",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "Mark this as the final approved handover person",
+   "fieldname": "is_final",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Final Selection"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-01 11:01:13.084961",
+ "modified_by": "Administrator",
+ "module": "Synarate HR",
+ "name": "Leave Handover Suggestion",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
