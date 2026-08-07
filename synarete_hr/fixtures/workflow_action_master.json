@@ -2,6 +2,20 @@
  {
   "docstatus": 0,
   "doctype": "Workflow Action Master",
+  "modified": "2026-08-02 23:17:26.791600",
+  "name": "Approve (Skip GM)",
+  "workflow_action_name": "Approve (Skip GM)"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
+  "modified": "2026-08-02 23:17:26.801367",
+  "name": "Escalate to GM/MD",
+  "workflow_action_name": "Escalate to GM/MD"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow Action Master",
   "modified": "2026-02-06 15:32:12.911760",
   "name": "Reject",
   "workflow_action_name": "Reject"
