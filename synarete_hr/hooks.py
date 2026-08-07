@@ -432,3 +432,7 @@ fixtures = [
         ]
     }
 ]
+# Override Leave Application to handle DocShare safely during workflow
+override_doctype_class = {
+    "Leave Application": "synarete_hr.synarate_hr.overrides.leave_application.LeaveApplication",
+}
