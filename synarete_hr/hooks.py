@@ -174,9 +174,10 @@ app_license = "mit"
 # Overriding Methods
 # ------------------------------
 #
-# override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "synarete_hr.event.get_events"
-# }
+override_whitelisted_methods = {
+    "hrms.hr.doctype.leave_application.leave_application.get_leave_details":
+        "synarete_hr.synarate_hr.api.leave_application.get_leave_details",
+}
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
