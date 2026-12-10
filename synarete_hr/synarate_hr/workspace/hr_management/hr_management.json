@@ -1,0 +1,233 @@
+{
+  "doctype": "Workspace",
+  "name": "HR Management",
+  "title": "HR Management",
+  "label": "HR Management",
+  "module": "Synarate HR",
+  "icon": "users",
+  "public": 1,
+  "is_hidden": 0,
+  "hide_custom": 0,
+  "for_user": "",
+  "sequence_id": 3,
+  "indicator_color": "blue",
+  "roles": [
+    {
+      "role": "HR Manager"
+    },
+    {
+      "role": "HR User"
+    },
+    {
+      "role": "General Manager"
+    },
+    {
+      "role": "System Manager"
+    }
+  ],
+  "content": "[{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Approvals</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Workflow Action\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ToDo\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Employee & Organization</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Grade\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Department\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Designation\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Branch\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Company\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Leave Management</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Application\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Allocation\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Type\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Compensatory Leave Request\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Extension Request\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Type Conversion Request\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Handover Suggestion\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Attendance & Scheduling</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Attendance\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Attendance Request\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Checkin\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Shift Assignment\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Expenses & Benefits</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Expense Claim\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Advance\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Travel Request\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Recruitment & Development</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Requisition\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Applicant\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Offer\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Training Program\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Training Event\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Appraisal\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Synarete HR Custom</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Certification\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Reports</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Synarete Leave Management Report\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Leave Balance\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>HR Settings</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"HR Settings\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Holiday List\",\"col\":4}}]",
+  "shortcuts": [
+    {
+      "label": "Workflow Action",
+      "type": "DocType",
+      "link_to": "Workflow Action",
+      "icon": "list"
+    },
+    {
+      "label": "ToDo",
+      "type": "DocType",
+      "link_to": "ToDo",
+      "icon": "list"
+    },
+    {
+      "label": "Employee",
+      "type": "DocType",
+      "link_to": "Employee",
+      "icon": "list"
+    },
+    {
+      "label": "Employee Grade",
+      "type": "DocType",
+      "link_to": "Employee Grade",
+      "icon": "list"
+    },
+    {
+      "label": "Department",
+      "type": "DocType",
+      "link_to": "Department",
+      "icon": "list"
+    },
+    {
+      "label": "Designation",
+      "type": "DocType",
+      "link_to": "Designation",
+      "icon": "list"
+    },
+    {
+      "label": "Branch",
+      "type": "DocType",
+      "link_to": "Branch",
+      "icon": "list"
+    },
+    {
+      "label": "Company",
+      "type": "DocType",
+      "link_to": "Company",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Application",
+      "type": "DocType",
+      "link_to": "Leave Application",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Allocation",
+      "type": "DocType",
+      "link_to": "Leave Allocation",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Type",
+      "type": "DocType",
+      "link_to": "Leave Type",
+      "icon": "list"
+    },
+    {
+      "label": "Compensatory Leave Request",
+      "type": "DocType",
+      "link_to": "Compensatory Leave Request",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Extension Request",
+      "type": "DocType",
+      "link_to": "Leave Extension Request",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Type Conversion Request",
+      "type": "DocType",
+      "link_to": "Leave Type Conversion Request",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Handover Suggestion",
+      "type": "DocType",
+      "link_to": "Leave Handover Suggestion",
+      "icon": "list"
+    },
+    {
+      "label": "Attendance",
+      "type": "DocType",
+      "link_to": "Attendance",
+      "icon": "list"
+    },
+    {
+      "label": "Attendance Request",
+      "type": "DocType",
+      "link_to": "Attendance Request",
+      "icon": "list"
+    },
+    {
+      "label": "Employee Checkin",
+      "type": "DocType",
+      "link_to": "Employee Checkin",
+      "icon": "list"
+    },
+    {
+      "label": "Shift Assignment",
+      "type": "DocType",
+      "link_to": "Shift Assignment",
+      "icon": "list"
+    },
+    {
+      "label": "Expense Claim",
+      "type": "DocType",
+      "link_to": "Expense Claim",
+      "icon": "list"
+    },
+    {
+      "label": "Employee Advance",
+      "type": "DocType",
+      "link_to": "Employee Advance",
+      "icon": "list"
+    },
+    {
+      "label": "Travel Request",
+      "type": "DocType",
+      "link_to": "Travel Request",
+      "icon": "list"
+    },
+    {
+      "label": "Job Requisition",
+      "type": "DocType",
+      "link_to": "Job Requisition",
+      "icon": "list"
+    },
+    {
+      "label": "Job Applicant",
+      "type": "DocType",
+      "link_to": "Job Applicant",
+      "icon": "list"
+    },
+    {
+      "label": "Job Offer",
+      "type": "DocType",
+      "link_to": "Job Offer",
+      "icon": "list"
+    },
+    {
+      "label": "Training Program",
+      "type": "DocType",
+      "link_to": "Training Program",
+      "icon": "list"
+    },
+    {
+      "label": "Training Event",
+      "type": "DocType",
+      "link_to": "Training Event",
+      "icon": "list"
+    },
+    {
+      "label": "Appraisal",
+      "type": "DocType",
+      "link_to": "Appraisal",
+      "icon": "list"
+    },
+    {
+      "label": "Employee Certification",
+      "type": "DocType",
+      "link_to": "Employee Certification",
+      "icon": "list"
+    },
+    {
+      "label": "Synarete Leave Management Report",
+      "type": "Report",
+      "link_to": "Synarete Leave Management Report",
+      "icon": "table"
+    },
+    {
+      "label": "Employee Leave Balance",
+      "type": "Report",
+      "link_to": "Employee Leave Balance",
+      "icon": "table"
+    },
+    {
+      "label": "HR Settings",
+      "type": "DocType",
+      "link_to": "HR Settings",
+      "icon": "list"
+    },
+    {
+      "label": "Holiday List",
+      "type": "DocType",
+      "link_to": "Holiday List",
+      "icon": "list"
+    }
+  ],
+  "charts": [],
+  "number_cards": [],
+  "quick_lists": [],
+  "custom_blocks": []
+}

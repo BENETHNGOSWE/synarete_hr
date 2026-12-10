@@ -9,7 +9,6 @@ ALLOWED_ROLES = {
     "HR Manager",
     "HR User",
     "General Manager",
-    "MD",
     "System Manager",
     "Administrator",
 }
@@ -34,16 +33,8 @@ def get_leave_details(
     )
 
     if not user_roles.intersection(ALLOWED_ROLES):
-        original_allocations = (
-            result.get("leave_allocation")
-            or {}
-        )
-
-        # Keep the leave type names for the dropdown,
-        # but remove allocation amounts and balances.
-        result["leave_allocation"] = {
-            leave_type: {}
-            for leave_type in original_allocations
-        }
+        # Do not return allocation rows or balances to non-privileged users.
+        # Leave Type options remain available via the DocType link field.
+        result["leave_allocation"] = {}
 
     return result

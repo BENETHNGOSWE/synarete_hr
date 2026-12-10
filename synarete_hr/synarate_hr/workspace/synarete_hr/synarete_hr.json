@@ -1,0 +1,71 @@
+{
+  "doctype": "Workspace",
+  "name": "Synarete HR",
+  "title": "Synarete HR",
+  "label": "Synarete HR",
+  "module": "Synarate HR",
+  "icon": "users",
+  "public": 1,
+  "is_hidden": 0,
+  "hide_custom": 0,
+  "for_user": "",
+  "sequence_id": 1,
+  "indicator_color": "blue",
+  "roles": [
+    {
+      "role": "Employee"
+    },
+    {
+      "role": "Employee Self Service"
+    }
+  ],
+  "content": "[{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>My Work</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ToDo\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>My Leave Requests</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Application\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Extension Request\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Leave Type Conversion Request\",\"col\":4}},{\"type\":\"header\",\"data\":{\"text\":\"<div style=\\\"padding-bottom: 8px;\\\"><span class=\\\"h4\\\"><b>Attendance & Employee Requests</b></span></div>\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Attendance Request\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Expense Claim\",\"col\":4}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Travel Request\",\"col\":4}}]",
+  "shortcuts": [
+    {
+      "label": "ToDo",
+      "type": "DocType",
+      "link_to": "ToDo",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Application",
+      "type": "DocType",
+      "link_to": "Leave Application",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Extension Request",
+      "type": "DocType",
+      "link_to": "Leave Extension Request",
+      "icon": "list"
+    },
+    {
+      "label": "Leave Type Conversion Request",
+      "type": "DocType",
+      "link_to": "Leave Type Conversion Request",
+      "icon": "list"
+    },
+    {
+      "label": "Attendance Request",
+      "type": "DocType",
+      "link_to": "Attendance Request",
+      "icon": "list"
+    },
+    {
+      "label": "Expense Claim",
+      "type": "DocType",
+      "link_to": "Expense Claim",
+      "icon": "list"
+    },
+    {
+      "label": "Travel Request",
+      "type": "DocType",
+      "link_to": "Travel Request",
+      "icon": "list"
+    }
+  ],
+  "charts": [],
+  "number_cards": [],
+  "quick_lists": [],
+  "custom_blocks": []
+}
